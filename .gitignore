@@ -1,0 +1,7 @@
+# Local BMad installation and work products
+/_bmad/
+/_bmad-output/
+/.agents/skills/bmad/
+/.agents/skills/bmad-*/
+/.agents/skills/bmod-*/
+/skills-lock.json
